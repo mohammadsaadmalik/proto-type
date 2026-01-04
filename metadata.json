@@ -1,0 +1,8 @@
+{
+  "name": "EduSphere AI - School Management System",
+  "description": "A comprehensive AI-powered school management platform for students, parents, teachers, and administrators with advanced analytics and an AI doubt-solving assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
